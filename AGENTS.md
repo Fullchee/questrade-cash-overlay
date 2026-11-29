@@ -4,8 +4,8 @@ Android app (Kotlin) that shows how much cash the selected Questrade account hol
 
 ## Finishing work
 
-1. Merge the finished branch into `main` and push `main`. Don't leave work on a branch or in an open PR.
-2. Once `git branch -r --contains <branch>` lists `origin/main`, remove the worktree with `git worktree remove` and delete the branch.
+1. Push the finished branch and open a PR with `gh pr create`.
+2. Once `gh pr view <branch> --json state` reports `MERGED`, remove the worktree with `git worktree remove` and delete the branch.
 
 ## Agent skills
 
