@@ -1,5 +1,7 @@
 # Questrade cash overlay
 
+Playbook: `~/personal-projects/home/docs/playbooks/android-kotlin-app.md`. Add lessons that apply to every project of this type there, not here.
+
 Android app (Kotlin) that shows how much cash the selected Questrade account holds in the order's currency, on the order screen. Scope: `docs/intent/questrade-cash-overlay.md`. Steps: `docs/plan.md`, one GitHub issue per step.
 
 ## Finishing work
@@ -22,5 +24,3 @@ The five default labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready
 Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
 
 ## Failure log
-
-One imperative line per mistake that happened at least once, inserted at a random spot in the list.
