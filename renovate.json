@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["local>Fullchee/renovate-config", "helpers:pinGitHubActionDigests"],
+  "extends": ["local>Fullchee/renovate-config"],
   "packageRules": [
     {
       "description": "The Android Gradle Plugin and Robolectric run on JDK 21; JDK 25 is too new for them.",
