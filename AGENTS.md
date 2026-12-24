@@ -21,6 +21,6 @@ The five default labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready
 
 Single-context: `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
 
-## Failure log
+## Lessons log
 
 One imperative line per mistake that happened at least once, inserted at a random spot in the list.
